@@ -1,6 +1,6 @@
 {
   "name": "dsh-link-parse",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "把聊天里出现的分享链接（B站/抖音/小红书/微博/知乎/GitHub/通用网页）解析成标题、作者、正文、封面、视频直链，并支持把视频/图片下载到 QQ 媒体目录后用 qq_send_video/qq_send_image 发出去。Link-to-content resolver for DeepSeek Harness.",
   "keywords": [
     "dsh",
@@ -27,6 +27,14 @@
   ],
   "license": "MIT",
   "author": "xfgil",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xfgil/dsh-link-parse.git"
+  },
+  "homepage": "https://github.com/xfgil/dsh-link-parse#readme",
+  "bugs": {
+    "url": "https://github.com/xfgil/dsh-link-parse/issues"
+  },
   "engines": {
     "node": ">=22"
   },

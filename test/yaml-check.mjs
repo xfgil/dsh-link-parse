@@ -1,6 +1,7 @@
 // 验证：cordis.yml 整份仍是合法 YAML，且 dsh-link-parse 插在合理位置。
 //
-// 从 DSH_HOME / USERPROFILE 推断 profile 路径，可用 DSH_PROFILE_DIR 覆盖：
+// 2026-10-29：原来这里写死了本机绝对路径（泄露用户名，且换台机器跑不了）。
+// 现在从 DSH_HOME / USERPROFILE 推断，可用环境变量覆盖：
 //   DSH_PROFILE_DIR=<profile 目录>  node test/yaml-check.mjs
 import { createRequire } from 'node:module';
 import { readFileSync, existsSync } from 'node:fs';
